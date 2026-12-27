@@ -1,0 +1,82 @@
+/* Teams Session Tracker colours. */
+
+.tsx-page {
+    --tsx-blue: #2B4C7E;
+    --tsx-green-grey: #7FA88B;
+    --tsx-blue-secondary: #6B7A8F;
+    --tsx-blue-light: #C9D3E0;
+    --tsx-red: #C0392B;
+}
+
+/* En-tête de page */
+.tsx-page .tsx-heading {
+    color: var(--tsx-blue);
+    font-weight: 700;
+    border-bottom: 3px solid var(--tsx-blue);
+    padding-bottom: 0.4rem;
+    margin-bottom: 1.25rem;
+}
+
+/* Bouton de synchronisation manuelle */
+.tsx-page .tsx-btn-primary {
+    background-color: var(--tsx-blue);
+    border-color: var(--tsx-blue);
+    color: #fff;
+}
+.tsx-page .tsx-btn-primary:hover,
+.tsx-page .tsx-btn-primary:focus {
+    background-color: #1F3A63;
+    border-color: #1F3A63;
+    color: #fff;
+}
+
+/* Tableau */
+.tsx-page table.generaltable {
+    border: 1px solid var(--tsx-blue-light);
+    border-radius: 4px;
+    overflow: hidden;
+}
+.tsx-page table.generaltable thead th {
+    background-color: var(--tsx-blue);
+    color: #fff;
+    border-color: var(--tsx-blue);
+    font-weight: 600;
+    white-space: nowrap;
+}
+.tsx-page table.generaltable thead th a {
+    color: #fff;
+    text-decoration: underline;
+}
+.tsx-page table.generaltable tbody tr:nth-child(even) {
+    background-color: #f5f8f9;
+}
+.tsx-page table.generaltable tbody tr:hover {
+    background-color: var(--tsx-blue-light);
+}
+
+/* Badges de statut de confirmation */
+.tsx-page .tsx-badge {
+    display: inline-block;
+    padding: 0.3em 0.7em;
+    border-radius: 12px;
+    font-size: 0.82em;
+    font-weight: 600;
+    color: #fff;
+    white-space: nowrap;
+}
+.tsx-page .tsx-badge-confirmed {
+    background-color: #1E7A46;
+}
+.tsx-page .tsx-badge-pending {
+    background-color: var(--tsx-blue-secondary);
+}
+.tsx-page .tsx-badge-neverlaunched {
+    background-color: var(--tsx-red);
+    color: #fff;
+}
+
+/* Alertes (ex. tuteur manquant) */
+.tsx-page .tsx-text-alert {
+    color: var(--tsx-red);
+    font-weight: 600;
+}
